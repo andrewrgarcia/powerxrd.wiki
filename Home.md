@@ -10,3 +10,5 @@ Welcome to the powerxrd wiki!
 - **Rietveld Refinement**: A pioneering effort to integrate Rietveld refinement method into XRD data analysis within Python. [Contributors Wanted: Develop Rietveld Refinement for PowerXRD’s Vertical XRD Analysis Integration](https://powerxrd.readthedocs.io/en/latest/index.html#contributors-wanted-develop-rietveld-refinement-for-powerxrd-s-vertical-xrd-analysis-integration)
 
 Documentation:
+* [Rietveld refinement]() - For anyone needing some background to collaborate on the open-source development of this method. 
+
