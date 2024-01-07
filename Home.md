@@ -1,5 +1,3 @@
-Welcome to the powerxrd wiki!
-
 <img src="https://raw.githubusercontent.com/andrewrgarcia/powerxrd/main/powerxrd.svg" width="300">
 
 
