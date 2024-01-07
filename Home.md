@@ -1,7 +1,6 @@
-<img src="https://raw.githubusercontent.com/andrewrgarcia/powerxrd/main/powerxrd.svg" width="300">
-
-
 [powerxrd](https://powerxrd.readthedocs.io/en/latest/): A Python package designed to analyzing data from X-ray diffraction (XRD) experiments. It stands out as the only open-source project on GitHub actively developing a Rietveld refining method, making it a unique and valuable tool for researchers and scientists.
+
+<img src="https://raw.githubusercontent.com/andrewrgarcia/powerxrd/main/powerxrd.svg" width="300">
 
 👉 [powerxrd’s open-source repository on GitHub](https://github.com/andrewrgarcia/powerxrd)
 
