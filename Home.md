@@ -32,7 +32,7 @@ It includes a working implementation of the **Rietveld refinement method**, curr
 
 ## 📚 Start Here
 
-* [🔧 Rietveld refinement](https://github.com/andrewrgarcia/powerxrd/wiki/%F0%9F%A7%AC-Rietveld-Refinement-in-PowerXRD)
+* [🧬 Rietveld refinement](https://github.com/andrewrgarcia/powerxrd/wiki/%F0%9F%A7%AC-Rietveld-Refinement-in-PowerXRD)
   Learn how PowerXRD handles staged refinement, pattern generation, and parameter fitting.
 
 * [📄 API & Package Docs](https://powerxrd.readthedocs.io/en/latest/)
