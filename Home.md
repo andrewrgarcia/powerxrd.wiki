@@ -1,3 +1,5 @@
+# 🧪 Welcome to PowerXRD
+
 **PowerXRD** is an open-source Python package for simulating and analyzing data from X-ray diffraction (XRD) experiments, with a focus on modularity, transparency, and exploratory workflows.
 
 It includes a working implementation of the **Rietveld refinement method**, currently supporting cubic models and a staged refinement interface. More structural models and features are on the way.
