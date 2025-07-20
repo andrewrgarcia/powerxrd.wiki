@@ -8,9 +8,9 @@ It includes a working implementation of the **Rietveld refinement method**, curr
   <img src="https://raw.githubusercontent.com/andrewrgarcia/powerxrd/refs/heads/main/docs/img/icon_xrd.png" width="300">
 </div>
 
-> ✨ **Live documentation**: [https://powerxrd.readthedocs.io/](https://powerxrd.readthedocs.io)
-> 🧩 **Source code**: [[GitHub repo](https://github.com/andrewrgarcia/powerxrd)](https://github.com/andrewrgarcia/powerxrd)
-> 🛠️ **Install**: `pip install powerxrd` or clone and install locally
+* ✨ **Live documentation**: [https://powerxrd.readthedocs.io/](https://powerxrd.readthedocs.io)
+* 🧩 **Source code**: [https://github.com/andrewrgarcia/powerxrd](https://github.com/andrewrgarcia/powerxrd)
+* 🛠️ **Install**: `pip install powerxrd` or clone and install locally
 
 ---
 
